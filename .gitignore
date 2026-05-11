@@ -1,0 +1,15 @@
+# Minified files
+*.min.js
+*.min.css
+
+# API response cache files
+response.json
+response_utf8.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
